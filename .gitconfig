@@ -1,0 +1,6 @@
+[user]
+	name = Arjun Fong
+	email = neriodomingos10@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
